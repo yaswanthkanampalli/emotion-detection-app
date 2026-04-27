@@ -1,0 +1,5 @@
+config.py
+data/
+models/
+__pycache__/
+*.keras
